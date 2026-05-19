@@ -1,0 +1,16 @@
+/* Tipografía general */
+body {
+  font-family: 'Roboto', sans-serif;
+}
+
+/* Títulos (rem) */
+.title-rem {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+/* Texto (em) */
+.text-em {
+  font-size: 1.2em;
+  font-style: italic;
+}
